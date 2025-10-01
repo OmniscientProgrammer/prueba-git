@@ -6,6 +6,7 @@ import javax.swing.JFrame;
 import javax.swing.JMenu;
 import javax.swing.JMenuBar;
 import javax.swing.JMenuItem;
+import javax.swing.JPanel;
 import javax.swing.JTabbedPane;
 
 public class EjemploVentanaMenuGit extends JFrame {
@@ -36,7 +37,22 @@ public class EjemploVentanaMenuGit extends JFrame {
         JTabbedPane panelPrincipal = new JTabbedPane();
         add(panelPrincipal, BorderLayout.CENTER);
         
+        JPanel panelDatosPersonales = new JPanel();
         
+        
+        
+        
+        
+        JPanel panelPreferencias = new JPanel();
+        JPanel panelComentarios = new JPanel();
+        
+        
+        panelPrincipal.addTab("Datos Personales", panelDatosPersonales);
+        panelPrincipal.addTab("Panel preferencias", panelPreferencias);
+        panelPrincipal.addTab("Comentarios", panelComentarios);
+        
+        
+        setVisible(true);
 
 }
 
